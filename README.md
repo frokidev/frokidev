@@ -1,14 +1,3 @@
-<!-- Quote (Multiline Typing — stays visible after typing) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=0969DA&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
-    <img alt="A big dream, a little faith, and a lot of work. Believe in me — or just wait and see." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
-  </picture>
-</div>
-
----
-
 ### Hi, I'm froki 👋
 
 I'm currently an **Odoo Expert** passionate about designing clean ERP solutions, streamlining complex business workflows, and turning operational challenges into reliable software.
@@ -29,4 +18,15 @@ Looking ahead, I'm on a journey to become a **Software Consultant** — bridging
   <a href="https://zalo.me/0879091203">
     <img src="https://img.shields.io/badge/Zalo-0879091203-0068FF?style=flat-square&logo=zalo&logoColor=white&labelColor=0D1117" alt="Zalo 0879091203" />
   </a>
+</div>
+
+<br />
+
+<!-- Quote (Multiline Typing — stays visible after typing) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=0969DA&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
+    <img alt="A big dream, a little faith, and a lot of work. Believe in me — or just wait and see." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=640&height=65&lines=A+big+dream%2C+a+little+faith%2C+and+a+lot+of+work.;Believe+in+me+%E2%80%94+or+just+wait+and+see." />
+  </picture>
 </div>
