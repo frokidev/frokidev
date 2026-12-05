@@ -1,12 +1,3 @@
-<!-- Banner: Adaptive Dark / Light Mode -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:111827%2C50:1E3A8A%2C100:0284C7&height=200&section=header&text=froki&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Odoo%20Expert%20%C2%B7%20Future%20Software%20Consultant&descAlignY=62&descSize=17" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:E0F2FE%2C50:38BDF8%2C100:0369A1&height=200&section=header&text=froki&fontSize=64&fontColor=0F172A&fontAlignY=38&desc=Odoo%20Expert%20%C2%B7%20Future%20Software%20Consultant&descAlignY=62&descSize=17" />
-    <img width="100%" alt="froki — Odoo Expert · Future Software Consultant" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827%2C50:1E3A8A%2C100:0284C7&height=200&section=header&text=froki&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Odoo%20Expert%20%C2%B7%20Future%20Software%20Consultant&descAlignY=62&descSize=17" />
-  </picture>
-</div>
-
 <!-- Quote (Multiline Typing — stays visible after typing) -->
 <div align="center">
   <picture>
