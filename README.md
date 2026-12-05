@@ -16,15 +16,6 @@
   </picture>
 </div>
 
-<!-- Role Badges -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Role-Odoo%20Expert-714B67?style=flat-square&logo=odoo&logoColor=white&labelColor=0D1117" alt="Odoo Expert" />
-  <img src="https://img.shields.io/badge/Path-Software%20Consultant-1F6FEB?style=flat-square&labelColor=0D1117" alt="Future Software Consultant" />
-  <img src="https://komarev.com/ghpvc/?username=frokidev&style=flat-square&color=0284C7&label=Profile+Views" alt="Profile Views" />
-</div>
-
-<br />
-
 ---
 
 ### Hi, I'm froki 👋
@@ -36,18 +27,6 @@ Looking ahead, I'm on a journey to become a **Software Consultant** — bridging
 - **Current Role:** Odoo Expert — ERP architecture, module customization & business process optimization
 - **Future Direction:** Software Consultant — system design, solution advisory & digital transformation
 - **Approach:** Understand the business deeply first, then build the cleanest solution that truly works
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpostgres%2Cjs%2Cts%2Creact%2Ccs%2Cdocker%2Cgit%2Cvscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpostgres%2Cjs%2Cts%2Creact%2Ccs%2Cdocker%2Cgit%2Cvscode&theme=light" />
-    <img alt="Core Tools" src="https://skillicons.dev/icons?i=py%2Cpostgres%2Cjs%2Cts%2Creact%2Ccs%2Cdocker%2Cgit%2Cvscode&theme=dark" />
-  </picture>
-</div>
-
-<br />
 
 ---
 
