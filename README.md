@@ -46,3 +46,17 @@ Looking ahead, I'm on a journey to become a **Software Consultant** — bridging
     <img alt="Core Tools" src="https://skillicons.dev/icons?i=py%2Cpostgres%2Cjs%2Cts%2Creact%2Ccs%2Cdocker%2Cgit%2Cvscode&theme=dark" />
   </picture>
 </div>
+
+<br />
+
+---
+
+<div align="center">
+  <p><strong>For work inquiries & collaboration</strong></p>
+  <a href="mailto:tuyenhuynh9123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-tuyenhuynh9123%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email tuyenhuynh9123@gmail.com" />
+  </a>
+  <a href="https://zalo.me/0879091203">
+    <img src="https://img.shields.io/badge/Zalo-0879091203-0068FF?style=flat-square&logo=zalo&logoColor=white&labelColor=0D1117" alt="Zalo 0879091203" />
+  </a>
+</div>
